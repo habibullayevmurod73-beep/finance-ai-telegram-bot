@@ -45,3 +45,7 @@ Desktop.ini
 # Exports and generated report images
 *.xlsx
 *.png
+# Keep README screenshots
+!docs/
+!docs/screenshots/
+!docs/screenshots/*.png
